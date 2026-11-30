@@ -1,4 +1,4 @@
-# UX Snapshot · Figma Project Snapshot skill for Claude
+# UX Snapshot · Project Snapshot skill for Claude
 
 ![UX Snapshot: a Claude skill that turns a scattered Figma file into a one-page project snapshot for stakeholders](docs/intro.png)
 
